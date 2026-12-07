@@ -135,9 +135,9 @@ if (signupForm && signupBtn) {
       }
       showToast('Account created! Check your email to verify.', 'success');
 
-      setTimeout(() => {
-        window.location.href = '/sign-in.html';
-      }, 2500);
+      // setTimeout(() => {
+      //   window.location.href = '/sign-in.html';
+      // }, 2500);
 
     } catch (error) {
       // Dismiss loading
