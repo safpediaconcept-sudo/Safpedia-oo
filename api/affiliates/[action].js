@@ -5,7 +5,7 @@ const { getFirebaseAdmin } = require('../../lib/firebase-admin');
 const { requireAdmin, getAuthedUser } = require('../../lib/auth');
 const { sendEmail, sendNotification, getRecipient } = require('../utils/[action]');
 
-const APP_URL = process.env.APP_URL || 'https://safpedia-oo.vercel.app';
+const APP_URL = process.env.APP_URL || 'www.safpediaconcepts.com';
 
 function generateReferralCode(seed) {
   const base = (seed || 'AFF').replace(/[^a-zA-Z]/g, '').toUpperCase().slice(0, 6) || 'AFF';

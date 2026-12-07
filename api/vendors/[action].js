@@ -43,7 +43,7 @@ async function computeHeldBalance(db, admin, vendorUid) {
 }
 
 
-const APP_URL = process.env.APP_URL || 'https://safpediaconcepts.com';
+const APP_URL = process.env.APP_URL || 'www.safpediaconcepts.com';
 
 /**
  * Consolidated vendors router — one Vercel serverless function serving
