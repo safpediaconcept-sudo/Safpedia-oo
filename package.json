@@ -12,10 +12,9 @@
   "license": "ISC",
   "dependencies": {
     "cloudinary": "^2.10.0",
-    "firebase-admin": "^12.17.0"
+    "firebase-admin": "^12.0.0"
   },
   "devDependencies": {
     "vercel": "^34.0.0"
   }
 }
-
