@@ -11,7 +11,7 @@ import { getFirestore } from 'https://www.gstatic.com/firebasejs/12.17.1/firebas
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyCSmbDLlOOv7SSpU7SJgb1whwbWQoWxffM",
-  authDomain: "safpediaconcept-fc6f3.firebaseapp.com",
+  authDomain: "www.safpediaconcepts.com",
   projectId: "safpediaconcept-fc6f3",
   storageBucket: "safpediaconcept-fc6f3.firebasestorage.app",
   messagingSenderId: "499308401998",
